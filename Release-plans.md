@@ -1,2 +1,2 @@
 # 0701
-- `http://api-test.hotelbyte.com` initial release for searching resources, you can try it out from `https://openapi.hotelbyte.com` with given test credentials. 
+- Initial release of `http://api-test.hotelbyte.com` for searching resources, you can try it out from `[https://openapi.hotelbyte.com](https://openapi.hotelbyte.com)` with given test credentials. 
